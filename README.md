@@ -1,0 +1,2 @@
+# myjavaprojects
+never give up
